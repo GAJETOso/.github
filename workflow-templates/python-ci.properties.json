@@ -1,0 +1,7 @@
+{
+  "name": "GAJETOso Python CI",
+  "description": "Ruff lint and pytest on Python 3.11.",
+  "iconName": "octicon beaker",
+  "categories": ["Python"],
+  "filePatterns": ["requirements.*\\.txt$", "pyproject.toml$"]
+}

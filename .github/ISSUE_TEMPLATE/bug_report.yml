@@ -1,0 +1,45 @@
+name: Bug report
+description: Something is broken or behaving wrongly
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: Where?
+      options: [Production, Staging / preview, Local]
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      options:
+        - "Critical: money, data or security at risk"
+        - "High: a main feature does not work"
+        - "Medium: workaround exists"
+        - "Low: cosmetic"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove passwords, keys and personal data first.
+      render: shell

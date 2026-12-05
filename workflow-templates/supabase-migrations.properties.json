@@ -1,0 +1,7 @@
+{
+  "name": "GAJETOso Supabase migrations",
+  "description": "Push supabase/migrations to the linked Supabase project when they change.",
+  "iconName": "octicon database",
+  "categories": ["Deployment"],
+  "filePatterns": ["supabase/migrations/.*\\.sql$"]
+}

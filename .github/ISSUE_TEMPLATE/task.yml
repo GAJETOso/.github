@@ -1,0 +1,22 @@
+name: Task
+description: A piece of work that is neither a bug nor a new feature (setup, refactor, docs, compliance)
+labels: [task]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs doing
+    validations:
+      required: true
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      value: |
+        - [ ]
+        - [ ]
+  - type: input
+    id: due
+    attributes:
+      label: Due date (if any)
+      placeholder: YYYY-MM-DD

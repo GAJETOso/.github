@@ -1,0 +1,7 @@
+{
+  "name": "GAJETOso Node CI",
+  "description": "Install, lint, test and build a Node.js / Next.js / Vite project on Node 22.",
+  "iconName": "octicon package",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["package.json$"]
+}
