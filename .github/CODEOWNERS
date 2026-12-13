@@ -1,0 +1,6 @@
+# Code owners for this repository (GAJETOso/.github).
+# GitHub does not share CODEOWNERS from here to other repos: copy this file
+# into each repo's root, .github/ or docs/ folder and adjust the paths.
+# The last matching line wins.
+
+*                     @GAJETOso
