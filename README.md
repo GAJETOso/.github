@@ -12,7 +12,6 @@ This repository is special. GitHub applies the files here to **every repo in the
 | `CONTRIBUTING.md` | Linked when someone opens an issue or PR |
 | `CODE_OF_CONDUCT.md` | Behaviour standards, shown in each repo's community profile |
 | `SUPPORT.md` | Where to get help, linked from the "New issue" page |
-| `profile/README.md` | Shown on the GAJETOso organisation profile page |
 | `workflow-templates/` | Starter CI workflows under **Actions → New workflow → By GAJETOso** |
 
 The repo must be named exactly `.github` and must be **public** for the defaults to reach every repo, private ones included. Nothing here is confidential.
@@ -23,7 +22,8 @@ A repo that needs something different just adds its own file at the same path; t
 
 These only work inside each repository, so copy them in where needed:
 
-- `CODEOWNERS` (in the repo root, `.github/` or `docs/`) to request reviews automatically
+- `CODEOWNERS` (in the repo root, `.github/` or `docs/`) to request reviews automatically. `.github/CODEOWNERS` here covers this repo only; copy it into other repos
 - `.devcontainer/devcontainer.json` for Codespaces / dev containers
 - `.github/workflows/` (the starter workflows here are templates; a repo adds them from the Actions tab)
 - `FUNDING.yml` is inherited, but is not set up because the organisation has no Sponsors or funding accounts listed yet
+- The profile page README: for a personal account it lives in a repo named `GAJETOso/GAJETOso`, not in `profile/` here
